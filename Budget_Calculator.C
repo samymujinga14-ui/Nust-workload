@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
     double revenue,expenses,surplus,deficit;
-printf("\nEnter revenue:");
+printf("\nEnter value:");
 scanf("%lf", &revenue);
 printf("\nEnter expenses" );
 scanf("%lf", &expenses);

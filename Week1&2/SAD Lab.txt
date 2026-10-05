@@ -1,0 +1,25 @@
+
+
+ 🛠️ Steps Completed So Far
+
+1. VirtualBox Networking
+- Opened **VirtualBox Preferences → Network → NAT Networks**.  
+- Created a custom NAT network (`SamyNet`) with IPv4 prefix `172.16.1.0/24`.  
+- Enabled DHCP so guests get automatic IPs.  
+- Attached both **Windows** and **Linux** VMs to this NAT network.
+
+2. Verify IP Addresses
+- Booted both VMs.  
+- Windows got IP `172.16.1.4`.  
+- Linux got IP `172.16.1.3`.  
+- Confirmed they’re in the same subnet and unique.
+
+3. Test Connectivity
+- From Windows → successfully pinged Linux (`ping 172.16.1.3`).  
+- From Linux → initially failed to ping Windows (firewall blocked ICMP).  
+- Fixed by creating a **Windows Firewall inbound rule** to allow ICMP (ping).  
+- After that, Linux successfully pinged Windows (`ping 172.16.1.4`). 
+
+ 
+
+

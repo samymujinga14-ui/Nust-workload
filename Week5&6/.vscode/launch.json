@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Study/First year/Second semester/PAP/NUST workload/ProjectA",
-      "program": "c:/Study/First year/Second semester/PAP/NUST workload/ProjectA/build/Debug/outDebug",
+      "cwd": "c:/Study/First year/Second semester/PAP/NUST workload/Week5&6",
+      "program": "c:/Study/First year/Second semester/PAP/NUST workload/Week5&6/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
